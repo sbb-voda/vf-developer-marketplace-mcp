@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/sbb-voda-vf-developer-marketplace-mcp-badge.png)](https://mseep.ai/app/sbb-voda-vf-developer-marketplace-mcp)
+
 # Postman MCP Generator
 
 Welcome to your generated MCP server! 🚀 This project was created with the [Postman MCP Generator](https://postman.com/explore/mcp-generator), configured to [Model Context Provider (MCP)](https://modelcontextprotocol.io/introduction) Server output mode. It provides you with:
